@@ -2,8 +2,8 @@
 
 > [!IMPORTANT]
 > **This repository is archived and rvlib is no longer maintained.**
-> Its last release, 0.0.6 (October 2021), stays on PyPI and conda-forge, so existing installs keep working, but it will receive no fixes.
-> It does not work with numba 0.57 or later ([#31](https://github.com/QuantEcon/rvlib/issues/31)).
+> Its last release, 0.0.6 (October 2021), remains available on PyPI and conda-forge, but it will receive no fixes,
+> and it does not work with numba 0.57 or later ([#31](https://github.com/QuantEcon/rvlib/issues/31)).
 
 Anyone who has used [`Distributions.jl`](https://github.com/JuliaStats/Distributions.jl) will tell
 you how nice the interface is relative to the "exotic" (the most polite word
