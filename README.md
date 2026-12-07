@@ -1,5 +1,9 @@
 ## `rvlib`
 
+> [!IMPORTANT]
+> **rvlib is no longer actively maintained, and this repository is planned to be archived.**
+> Its last release, 0.0.6 (October 2021), stays on PyPI and conda-forge, so existing installs keep working, but it will receive no fixes.
+
 Anyone who has used [`Distributions.jl`](https://github.com/JuliaStats/Distributions.jl) will tell
 you how nice the interface is relative to the "exotic" (the most polite word
 we can think of) interface to distributions exposed by
